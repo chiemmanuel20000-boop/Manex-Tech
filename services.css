@@ -1,0 +1,28 @@
+body{
+    background: linear-gradient(to left,rgb(219, 216, 215), rgb(124, 146, 243));
+}
+section{
+    display: flex;
+    padding: 20px;
+    gap: 60px;
+    align-items: center;
+    justify-content: center;
+}
+.tab{
+    background-color: rgb(124, 141, 219);
+    border-radius: 20px;
+    padding: 30px 30px 30px 30px;
+}
+.our h1{
+    padding-left: 550px;
+}
+.tab h2{
+    font-size: 25px;
+    padding-left: 90px;
+}
+.tab i .fa-solid fa-calendar-days{
+    padding-right: 300px;
+}
+p{
+    font-weight: 600;
+}

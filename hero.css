@@ -1,0 +1,76 @@
+img{
+    float: left;
+    border-radius: 50%;
+    margin-right: 60px;
+    box-shadow: 0 0 50px  rgb(8, 25, 99); 
+}
+p{
+    font-weight: 500;
+    font-size: 30px;
+    color: rgb(87, 95, 219);
+}
+span{
+    color: rgb(94, 97, 136);
+    box-shadow: 0 0 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+div{
+    margin: 10px;
+}
+body{
+    background: linear-gradient(to left,rgb(219, 216, 215), rgb(124, 146, 243));
+}
+.innodiv{
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    height: 100px;
+}
+ul li{
+    display: inline-block;
+    font-size: 20px;
+    padding: 20px;
+    list-style: none;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.MANEXTECH{
+    font-size: 20px;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(58, 70, 245);
+}
+*{
+    text-decoration: none;
+}
+ul li a:hover{
+    color: red;
+    box-shadow: 0 0 50px rgb(41, 49, 156);
+}
+.MANEXTECH a:hover{
+    color: rgb(48, 55, 155);
+}
+button{
+    margin-right: 20px;
+    font-size: 20px;
+    background-color: rgb(151, 155, 209);
+    color: blueviolet;
+    border-radius: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.set{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+}
+.tab{
+    margin-right: 20px;
+}
+.tob{
+    margin-right: 20px;
+}
+.but{
+    color: rgb(82, 83, 110);
+    font-weight: 600;
+    font-family: 'Times New Roman', Times, serif;
+}

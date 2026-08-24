@@ -1,0 +1,21 @@
+.Manex{
+   width: 200px; 
+  padding: 10px;
+   border-radius: 10px;
+   text-align: center;
+   padding-bottom: 5px;
+   margin-bottom: 100px;
+
+
+}
+body{
+    padding-left: 500px;
+    background: linear-gradient(to left,rgb(219, 216, 215), rgb(124, 146, 243));
+    background-repeat: no-repeat;
+    padding-top: 150px;
+    
+}
+.Manex h2{
+    border-radius: 10px;
+    font-size: 40px;
+}
